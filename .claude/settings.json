@@ -1,0 +1,23 @@
+{
+  "model": "opus",
+  "permissions": {
+    "allow": [
+      "Bash(bundle install)",
+      "Bash(bundle exec rake test)",
+      "Bash(rake test)",
+      "Bash(rails test)",
+
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(grep:*)",
+      "Bash(ps:*)",
+
+      "Bash(bundle show:*)",
+      "Bash(gem open:*)",
+      "WebFetch(domain:ombulabs.ai)",
+      "WebFetch(domain:fastruby.io)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:rubygems.org)"
+    ]
+  }
+}
